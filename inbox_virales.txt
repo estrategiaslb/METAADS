@@ -1,0 +1,8 @@
+# Buzón rápido de Reels y Posts virales — Estudio LB
+# Pegá una URL de Instagram por línea (Reels o Posts/Carruseles).
+# También podés sumar metadatos opcionales separados por '|':
+#   https://www.instagram.com/reel/CODIGO123/
+#   https://www.instagram.com/reel/CODIGO456/ | @inverarg | 250000
+#   https://www.instagram.com/p/CODIGO789/ | @rginversionesok | 80000
+#
+# Las líneas que empiezan con # se ignoran. Las URLs ya analizadas se omiten automáticamente.
